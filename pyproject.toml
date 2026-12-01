@@ -32,15 +32,15 @@ classifiers = [
 ]
 
 dependencies = [
-    "spaday[widget]>=0.13,<1.0",
-    "spaday-dagre>=0.3,<1.0",
+    "spaday[widget]>=0.14.5,<1.0",
+    "spaday-dagre>=0.3.1,<1.0",
 ]
 
 [project.optional-dependencies]
 lite = [
     "jupyterlite-core[contents]==0.8.7",
     "jupyterlite-pyodide-kernel==0.8.7",
-    "jupyterlab-widgets==3.0.15",
+    "jupyterlab-widgets==3.0.17",
     "pip",
 ]
 
@@ -50,7 +50,7 @@ develop = [
     "check-dist",
     "codespell",
     "hatchling",
-    "jupyterlab>=4.6.4,<5",
+    "jupyterlab>=4.6.6,<5",
     "mdformat",
     "mdformat-myst",
     "mdformat-tables>=1",
