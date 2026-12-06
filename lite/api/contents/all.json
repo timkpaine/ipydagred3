@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2026-11-29T16:10:18.920774Z",
+      "created": "2026-12-06T16:30:12.131485Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2026-11-29T16:10:14.330350Z",
+      "last_modified": "2026-12-06T16:30:07.481688Z",
       "mimetype": null,
       "name": "examples.ipynb",
       "path": "examples.ipynb",
@@ -15,11 +15,11 @@
       "writable": true
     }
   ],
-  "created": "2026-11-29T16:10:18.920774Z",
+  "created": "2026-12-06T16:30:12.131485Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2026-11-29T16:10:18.920774Z",
+  "last_modified": "2026-12-06T16:30:12.131485Z",
   "mimetype": null,
   "name": "",
   "path": "",

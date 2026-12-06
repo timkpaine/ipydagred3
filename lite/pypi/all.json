@@ -5,19 +5,19 @@
         {
           "comment_text": "",
           "digests": {
-            "md5": "e5748d3c069c16bb08a51495503b2d2f",
-            "sha256": "d894a5b84c39f722b8cdd8632dc3a70ae74db3e22b0d51931a9718860117449c"
+            "md5": "b543c36d791418781c14e32a2f210aeb",
+            "sha256": "4677c6f2f25f42f64bb8e0e9c3e932cf23e96a2865c2bf52032bd5e9212d983c"
           },
           "downloads": -1,
           "filename": "ipydagred3-0.4.1-py3-none-any.whl",
           "has_sig": false,
-          "md5_digest": "e5748d3c069c16bb08a51495503b2d2f",
+          "md5_digest": "b543c36d791418781c14e32a2f210aeb",
           "packagetype": "bdist_wheel",
           "python_version": "py3",
           "requires_python": ">=3.11",
-          "size": 19086,
-          "upload_time": "2026-11-29T16:10:14.337296Z",
-          "upload_time_iso_8601": "2026-11-29T16:10:14.337296Z",
+          "size": 19089,
+          "upload_time": "2026-12-06T16:30:07.491464Z",
+          "upload_time_iso_8601": "2026-12-06T16:30:07.491464Z",
           "url": "./ipydagred3-0.4.1-py3-none-any.whl",
           "yanked": false,
           "yanked_reason": null
@@ -27,24 +27,24 @@
   },
   "spaday": {
     "releases": {
-      "0.13.1": [
+      "0.14.5": [
         {
           "comment_text": "",
           "digests": {
-            "md5": "54a76f88ef7dbd36ca12f42917e39f6f",
-            "sha256": "e393df4092d1e04be2ab90412d7997907b3a346de3ed22de652f18d59f390b6e"
+            "md5": "54fb447efdeb75b8f69203ef9ab07ca4",
+            "sha256": "9e07a69090dff2bbc52d66466c6c7c43d482491cbfa19a2f624f5c9dc508bb12"
           },
           "downloads": -1,
-          "filename": "spaday-0.13.1-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+          "filename": "spaday-0.14.5-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
           "has_sig": false,
-          "md5_digest": "54a76f88ef7dbd36ca12f42917e39f6f",
+          "md5_digest": "54fb447efdeb75b8f69203ef9ab07ca4",
           "packagetype": "bdist_wheel",
           "python_version": "py3",
           "requires_python": ">=3.10",
-          "size": 2115391,
-          "upload_time": "2026-11-29T16:10:15.291234Z",
-          "upload_time_iso_8601": "2026-11-29T16:10:15.291234Z",
-          "url": "./spaday-0.13.1-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
+          "size": 3730428,
+          "upload_time": "2026-12-06T16:30:08.135401Z",
+          "upload_time_iso_8601": "2026-12-06T16:30:08.135401Z",
+          "url": "./spaday-0.14.5-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
           "yanked": false,
           "yanked_reason": null
         }
@@ -53,24 +53,24 @@
   },
   "spaday-dagre": {
     "releases": {
-      "0.3.0": [
+      "0.3.1": [
         {
           "comment_text": "",
           "digests": {
-            "md5": "d3f6b883ffbbd86869f323bb0af7f711",
-            "sha256": "82be43ccac733cccc32d10dd7fa13c28a3c91842938c263458f5cba5757fb6b6"
+            "md5": "026cd2895906e79196defb7a1cc6f093",
+            "sha256": "9f96303c4901312dd0e9e33034fc229ac4a1c93a368cbfbbc581125784def9c3"
           },
           "downloads": -1,
-          "filename": "spaday_dagre-0.3.0-py3-none-any.whl",
+          "filename": "spaday_dagre-0.3.1-py3-none-any.whl",
           "has_sig": false,
-          "md5_digest": "d3f6b883ffbbd86869f323bb0af7f711",
+          "md5_digest": "026cd2895906e79196defb7a1cc6f093",
           "packagetype": "bdist_wheel",
           "python_version": "py3",
           "requires_python": ">=3.11",
-          "size": 138973,
-          "upload_time": "2026-11-29T16:10:15.292201Z",
-          "upload_time_iso_8601": "2026-11-29T16:10:15.292201Z",
-          "url": "./spaday_dagre-0.3.0-py3-none-any.whl",
+          "size": 141614,
+          "upload_time": "2026-12-06T16:30:08.136977Z",
+          "upload_time_iso_8601": "2026-12-06T16:30:08.136977Z",
+          "url": "./spaday_dagre-0.3.1-py3-none-any.whl",
           "yanked": false,
           "yanked_reason": null
         }
