@@ -64,6 +64,7 @@ jobs:
         if: always()
 
       - name: Publish test results
+        if: runner.os == 'Linux'
         uses: EnricoMi/publish-unit-test-result-action@da5b7be67623cd59bbbd1a0ce4f022050a55605f  # v2.26.0
         with:
           files: '**/junit.xml'
