@@ -67,7 +67,7 @@ jupyterlite: build  ## build examples.ipynb into dist/lite
 	python docs/lite/prepare.py
 	mkdir -p docs/lite/pypi
 	cp dist/ipydagred3-*.whl docs/lite/pypi/
-	python -m pip download --no-deps --only-binary=:all: --platform pyemscripten_2026_0_wasm32 --python-version 314 --implementation cp --abi cp314 --dest docs/lite/pypi "spaday==0.13.1" "spaday-dagre==0.3.0"
+	python -m pip download --no-deps --only-binary=:all: --platform pyemscripten_2026_0_wasm32 --python-version 314 --implementation cp --abi cp314 --dest docs/lite/pypi "spaday==0.14.5" "spaday-dagre==0.3.1"
 	python -m jupyter lite build --lite-dir docs/lite --output-dir $(CURDIR)/dist/lite
 	cp docs/lite/index.html dist/lite/index.html
 
