@@ -2,7 +2,7 @@
   "jupyter-config-data": {
     "appName": "ipydagred3",
     "appUrl": "./lab",
-    "appVersion": "0.8.7",
+    "appVersion": "0.8.8",
     "baseUrl": "./",
     "contentsAllJsonFile": "all.json",
     "defaultKernelName": "python",
@@ -415,7 +415,7 @@
           "enableRunUntilComplete": false
         },
         "pipliteUrls": [
-          "./pypi/all.json?sha256=ee8be7ab37ce3379d65644f2798b36b87616e876482ecd90a4f23fd891a098dd",
+          "./pypi/all.json?sha256=77a171311ad09dfc3faf4d25a8246245d57f95f41d8482e4646156725cc02a35",
           "./extensions/@jupyterlite/pyodide-kernel-extension/static/pypi/all.json?sha256=2eef5d56d249d64b3f88bb6036c70b54bd5b8ccbc243157e6fc77a4743e6eec7"
         ],
         "pyodideUrl": "https://cdn.jsdelivr.net/pyodide/v314.0.7/full/pyodide.mjs"
@@ -424,11 +424,11 @@
     "versionInfo": {
       "@jupyter-notebook/application": {
         "label": "Jupyter Notebook",
-        "version": "7.6.4"
+        "version": "7.6.6"
       },
       "@jupyterlab/application": {
         "label": "JupyterLab",
-        "version": "4.6.5"
+        "version": "4.6.7"
       }
     }
   },
