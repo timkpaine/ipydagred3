@@ -415,7 +415,7 @@
           "enableRunUntilComplete": false
         },
         "pipliteUrls": [
-          "./pypi/all.json?sha256=8e0d2bca0fa16ac76c33856635eb824bfec961173d3781b5720d4ad3ec5ef752",
+          "./pypi/all.json?sha256=ee8be7ab37ce3379d65644f2798b36b87616e876482ecd90a4f23fd891a098dd",
           "./extensions/@jupyterlite/pyodide-kernel-extension/static/pypi/all.json?sha256=2eef5d56d249d64b3f88bb6036c70b54bd5b8ccbc243157e6fc77a4743e6eec7"
         ],
         "pyodideUrl": "https://cdn.jsdelivr.net/pyodide/v314.0.7/full/pyodide.mjs"

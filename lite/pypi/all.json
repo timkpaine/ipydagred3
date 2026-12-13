@@ -5,19 +5,19 @@
         {
           "comment_text": "",
           "digests": {
-            "md5": "b543c36d791418781c14e32a2f210aeb",
-            "sha256": "4677c6f2f25f42f64bb8e0e9c3e932cf23e96a2865c2bf52032bd5e9212d983c"
+            "md5": "980a1662d966ab2cd404971aab92862c",
+            "sha256": "b64f03f44f0d3b3fb07e408fb1cb4ce27299715704618cf7b64a59feaadaf978"
           },
           "downloads": -1,
           "filename": "ipydagred3-0.4.1-py3-none-any.whl",
           "has_sig": false,
-          "md5_digest": "b543c36d791418781c14e32a2f210aeb",
+          "md5_digest": "980a1662d966ab2cd404971aab92862c",
           "packagetype": "bdist_wheel",
           "python_version": "py3",
           "requires_python": ">=3.11",
-          "size": 19089,
-          "upload_time": "2026-12-06T16:30:07.491464Z",
-          "upload_time_iso_8601": "2026-12-06T16:30:07.491464Z",
+          "size": 19095,
+          "upload_time": "2026-12-13T22:15:11.223800Z",
+          "upload_time_iso_8601": "2026-12-13T22:15:11.223800Z",
           "url": "./ipydagred3-0.4.1-py3-none-any.whl",
           "yanked": false,
           "yanked_reason": null
@@ -42,8 +42,8 @@
           "python_version": "py3",
           "requires_python": ">=3.10",
           "size": 3730428,
-          "upload_time": "2026-12-06T16:30:08.135401Z",
-          "upload_time_iso_8601": "2026-12-06T16:30:08.135401Z",
+          "upload_time": "2026-12-13T22:15:12.220115Z",
+          "upload_time_iso_8601": "2026-12-13T22:15:12.220115Z",
           "url": "./spaday-0.14.5-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
           "yanked": false,
           "yanked_reason": null
@@ -68,8 +68,8 @@
           "python_version": "py3",
           "requires_python": ">=3.11",
           "size": 141614,
-          "upload_time": "2026-12-06T16:30:08.136977Z",
-          "upload_time_iso_8601": "2026-12-06T16:30:08.136977Z",
+          "upload_time": "2026-12-13T22:15:12.221535Z",
+          "upload_time_iso_8601": "2026-12-13T22:15:12.221535Z",
           "url": "./spaday_dagre-0.3.1-py3-none-any.whl",
           "yanked": false,
           "yanked_reason": null
