@@ -16,8 +16,8 @@
           "python_version": "py3",
           "requires_python": ">=3.11",
           "size": 19098,
-          "upload_time": "2026-12-13T22:19:41.951553Z",
-          "upload_time_iso_8601": "2026-12-13T22:19:41.951553Z",
+          "upload_time": "2026-12-27T00:30:31.511346Z",
+          "upload_time_iso_8601": "2026-12-27T00:30:31.511346Z",
           "url": "./ipydagred3-0.4.1-py3-none-any.whl",
           "yanked": false,
           "yanked_reason": null
@@ -42,8 +42,8 @@
           "python_version": "py3",
           "requires_python": ">=3.10",
           "size": 3730428,
-          "upload_time": "2026-12-13T22:19:42.620588Z",
-          "upload_time_iso_8601": "2026-12-13T22:19:42.620588Z",
+          "upload_time": "2026-12-27T00:30:32.048304Z",
+          "upload_time_iso_8601": "2026-12-27T00:30:32.048304Z",
           "url": "./spaday-0.14.5-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
           "yanked": false,
           "yanked_reason": null
@@ -68,8 +68,8 @@
           "python_version": "py3",
           "requires_python": ">=3.11",
           "size": 141614,
-          "upload_time": "2026-12-13T22:19:42.621950Z",
-          "upload_time_iso_8601": "2026-12-13T22:19:42.621950Z",
+          "upload_time": "2026-12-27T00:30:32.049797Z",
+          "upload_time_iso_8601": "2026-12-27T00:30:32.049797Z",
           "url": "./spaday_dagre-0.3.1-py3-none-any.whl",
           "yanked": false,
           "yanked_reason": null
