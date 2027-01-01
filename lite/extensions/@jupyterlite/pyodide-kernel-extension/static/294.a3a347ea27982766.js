@@ -1,0 +1,2 @@
+(self.rspackChunk_jupyterlite_pyodide_kernel_extension=self.rspackChunk_jupyterlite_pyodide_kernel_extension||[]).push([[294],{634(e){function n(e){var n=Error("Cannot find module '"+e+"'");throw n.code="MODULE_NOT_FOUND",n}n.keys=()=>[],n.resolve=n,n.id=634,e.exports=n}}]);
+//# sourceMappingURL=294.a3a347ea27982766.js.map?v=a3a347ea27982766

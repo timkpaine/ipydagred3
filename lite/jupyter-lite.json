@@ -2,7 +2,7 @@
   "jupyter-config-data": {
     "appName": "ipydagred3",
     "appUrl": "./lab",
-    "appVersion": "0.8.8",
+    "appVersion": "0.9.0",
     "baseUrl": "./",
     "contentsAllJsonFile": "all.json",
     "defaultKernelName": "python",
@@ -18,7 +18,7 @@
       },
       {
         "extension": "./extension",
-        "load": "static/remoteEntry.3fd2fc616c9d99ad.js",
+        "load": "static/remoteEntry.84d2009572ef3fd9.js",
         "name": "@jupyterlite/pyodide-kernel-extension"
       },
       {
@@ -415,8 +415,8 @@
           "enableRunUntilComplete": false
         },
         "pipliteUrls": [
-          "./pypi/all.json?sha256=9a41f5bb94c4092ec61af4ede217eff108327f9696527fc704f042cc7febd196",
-          "./extensions/@jupyterlite/pyodide-kernel-extension/static/pypi/all.json?sha256=2eef5d56d249d64b3f88bb6036c70b54bd5b8ccbc243157e6fc77a4743e6eec7"
+          "./pypi/all.json?sha256=a58f156a91bd4204fe1cff3d2f09431bcd483bdba6b795abfb9cd4d6d1026868",
+          "./extensions/@jupyterlite/pyodide-kernel-extension/static/pypi/all.json?sha256=f5278ab615f71beeb2cdb3d127afaa5dc1e999376771e0b8804105afe2f2e82a"
         ],
         "pyodideUrl": "https://cdn.jsdelivr.net/pyodide/v314.0.7/full/pyodide.mjs"
       }
@@ -424,11 +424,11 @@
     "versionInfo": {
       "@jupyter-notebook/application": {
         "label": "Jupyter Notebook",
-        "version": "7.6.6"
+        "version": "7.7.0"
       },
       "@jupyterlab/application": {
         "label": "JupyterLab",
-        "version": "4.6.7"
+        "version": "4.7.0"
       }
     }
   },

@@ -19,6 +19,25 @@ const liteAppData = topLevelData.jupyterlite.apps.reduce(
   {},
 );
 
+// Every library of these scopes is a singleton, as in JupyterLab
+// (buildutils/src/ensure-repo.ts); the external singletons are listed in
+// app/package.json. scripts/check-integrity.py applies the same rule.
+const SINGLETON_SCOPES = ['@jupyterlab/', '@jupyter-notebook/', '@jupyterlite/'];
+const singletonPackages = new Set([
+  ...topLevelData.jupyterlab.singletonPackages,
+  ...topLevelData.jupyterlite.singletonPackages,
+]);
+
+function isSingleton(pkg) {
+  if (singletonPackages.has(pkg)) {
+    return true;
+  }
+  return (
+    SINGLETON_SCOPES.some((scope) => pkg.startsWith(scope)) &&
+    !pkg.endsWith('-extension')
+  );
+}
+
 const licensePlugins = [];
 
 if (!process.env.NO_WEBPACK_LICENSES) {
@@ -146,8 +165,8 @@ function createShared(packageData, shared = null) {
   }
 
   // Add singleton package information
-  for (let pkg of packageData.jupyterlab.singletonPackages) {
-    if (shared[pkg]) {
+  for (const pkg of Object.keys(shared)) {
+    if (isSingleton(pkg)) {
       shared[pkg].singleton = true;
     }
   }
@@ -264,6 +283,8 @@ class CompileSchemasPlugin {
       const schemaDir = path.resolve(topLevelBuild, './schemas');
       const files = glob.sync(`${schemaDir}/**/*.json`, {
         ignore: [`${schemaDir}/all*.json`],
+        // schemaDir contains backslashes on Windows
+        windowsPathsNoEscape: true,
       });
       const all = files.map((file) => {
         const schema = fs.readJSONSync(file);
@@ -307,6 +328,13 @@ module.exports = [
     devtool: 'source-map',
     entry: allEntryPoints,
     resolve: {
+      alias: {
+        // Use the TeX font of JupyterLab for MathJax, so the default font
+        // (New Computer Modern) is not bundled.
+        '#default-font': '@mathjax/mathjax-tex-font/mjs',
+        // Keep the absolute path of the build folder out of the bundle.
+        '#root/root.js': '@jupyterlab/mathjax-extension/lib/mathjaxroot.js',
+      },
       fallback: {
         util: false,
       },
@@ -323,8 +351,6 @@ module.exports = [
       assetModuleFilename: '[name][ext][query]',
     },
     ignoreWarnings: [
-      // mathjax-full uses __dirname which gets mocked in browser builds
-      { module: /mathjax-full/, message: /__dirname/ },
       // Suppress license file warnings for Jupyter ecosystem packages
       // (handleMissingLicenseText provides the text, but warning is logged first)
       /license-webpack-plugin: could not find any license file for @jupyterlite\//,
@@ -333,6 +359,7 @@ module.exports = [
       /license-webpack-plugin: could not find any license file for @jupyter\//,
       /license-webpack-plugin: could not find any license file for @lumino\//,
       // Third-party packages without license files in their npm distributions
+      /license-webpack-plugin: could not find any license file for @mathjax\/mathjax-/,
       /license-webpack-plugin: could not find any license file for @microsoft\/fast-/,
       /license-webpack-plugin: could not find any license file for json-schema-merge-allof/,
       /license-webpack-plugin: could not find any license file for vega-lite/,
@@ -343,14 +370,18 @@ module.exports = [
           resourceQuery: /raw/,
           type: 'asset/source',
         },
-        // just keep the woff2 fonts from fontawesome
-        {
-          test: /fontawesome-free.*\.(svg|eot|ttf|woff)$/,
-          exclude: /fontawesome-free.*\.woff2$/,
-        },
         {
           test: /\.(jpe?g|png|gif|ico|eot|ttf|map|woff2?)(\?v=\d+\.\d+\.\d+)?$/i,
           type: 'asset/resource',
+        },
+        // Browsers only load the woff2 Font Awesome fonts: make the other formats
+        // empty data URLs. Keep after the rule above (the last type wins).
+        {
+          test: /fontawesome-free[\\/]webfonts[\\/].*\.(svg|eot|ttf|woff)$/,
+          type: 'asset/inline',
+          generator: {
+            dataUrl: () => 'data:,',
+          },
         },
         {
           resourceQuery: /text/,

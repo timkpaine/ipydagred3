@@ -1,6 +1,6 @@
 {
   "name": "@jupyterlite/pyodide-kernel-extension",
-  "version": "0.8.7",
+  "version": "0.9.0",
   "description": "JupyterLite - Pyodide Kernel Extension",
   "homepage": "https://github.com/jupyterlite/pyodide-kernel",
   "bugs": {
@@ -47,16 +47,16 @@
     "watch:labextension": "jupyter labextension watch ."
   },
   "dependencies": {
-    "@jupyterlab/application": "^4.6.5",
-    "@jupyterlab/coreutils": "^6.6.5",
-    "@jupyterlab/logconsole": "^4.6.5",
-    "@jupyterlite/apputils": "^0.8.7",
-    "@jupyterlite/pyodide-kernel": "^0.8.7",
-    "@jupyterlite/services": "^0.8.7"
+    "@jupyterlab/application": "^4.7.0",
+    "@jupyterlab/coreutils": "^6.7.0",
+    "@jupyterlab/logconsole": "^4.7.0",
+    "@jupyterlite/apputils": "^0.9.0",
+    "@jupyterlite/pyodide-kernel": "^0.9.0",
+    "@jupyterlite/services": "^0.9.0"
   },
   "devDependencies": {
-    "@jupyter/builder": "^1.2.2",
-    "rimraf": "^6.0.1",
+    "@jupyter/builder": "^1.4.0",
+    "rimraf": "^6.1.4",
     "typescript": "~5.9.3"
   },
   "publishConfig": {
@@ -73,7 +73,7 @@
       }
     },
     "_build": {
-      "load": "static/remoteEntry.3fd2fc616c9d99ad.js",
+      "load": "static/remoteEntry.84d2009572ef3fd9.js",
       "extension": "./extension"
     }
   },

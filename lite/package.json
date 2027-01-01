@@ -1,6 +1,6 @@
 {
   "name": "@jupyterlite/app",
-  "version": "0.8.8",
+  "version": "0.9.0",
   "private": true,
   "homepage": "https://github.com/jupyterlite/jupyterlite",
   "bugs": {
@@ -20,15 +20,47 @@
     "watch": "rspack --watch --config rspack.config.watch.js"
   },
   "devDependencies": {
-    "@jupyter/builder": "^1.2.2",
+    "@jupyter/builder": "^1.3.1",
     "@rspack/cli": "^2.0.2",
     "@rspack/core": "^2.0.2",
     "fs-extra": "^9.0.1",
-    "glob": "^7.2.0",
-    "handlebars": "^4.7.9",
+    "glob": "^14.0.6",
+    "handlebars": "^4.7.10",
     "rimraf": "^5.0.1",
     "webpack-bundle-analyzer": "^4.8.0",
     "webpack-merge": "^5.9.0"
+  },
+  "jupyterlab": {
+    "singletonPackages": [
+      "@codemirror/language",
+      "@codemirror/state",
+      "@codemirror/view",
+      "@jupyter/react-components",
+      "@jupyter/web-components",
+      "@jupyter/ydoc",
+      "@lezer/common",
+      "@lezer/highlight",
+      "@lumino/algorithm",
+      "@lumino/application",
+      "@lumino/commands",
+      "@lumino/coreutils",
+      "@lumino/datagrid",
+      "@lumino/disposable",
+      "@lumino/domutils",
+      "@lumino/dragdrop",
+      "@lumino/keyboard",
+      "@lumino/messaging",
+      "@lumino/polling",
+      "@lumino/properties",
+      "@lumino/signaling",
+      "@lumino/virtualdom",
+      "@lumino/widgets",
+      "@microsoft/fast-element",
+      "@microsoft/fast-foundation",
+      "react",
+      "react-dom",
+      "yjs"
+    ]
   },
   "jupyterlite": {
     "apps": [
@@ -38,6 +70,9 @@
       "edit",
       "notebooks",
       "consoles"
+    ],
+    "singletonPackages": [
+      "mock-socket"
     ]
   }
 }
