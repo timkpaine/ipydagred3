@@ -26,7 +26,8 @@ test("opens examples.ipynb by default and runs it with the Pyodide kernel", asyn
   }
   await notebook.locator(".jp-Cell").first().click();
   await page.getByRole("menuitem", { name: "Run", exact: true }).click();
-  await page.getByRole("menuitem", { name: "Run All Cells", exact: true }).click();
+  const runAll = { name: "Run All Cells", exact: true };
+  await page.getByRole("menuitemcheckbox", runAll).or(page.getByRole("menuitem", runAll)).click();
   await expect(notebook.getByText(`ipydagred3 ${version}`, { exact: true })).toBeVisible({
     timeout: 240_000,
   });
